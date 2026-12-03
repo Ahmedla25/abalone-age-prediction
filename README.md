@@ -1,6 +1,7 @@
 # Abalone Age Prediction (PyCaret 4.0)
 
-Final project, Project 3 (regression). Laiba Ahmed, 991691793.
+Final project, Project 3 (regression). 
+Made by Laiba Ahmed.
 
 **Video presentation:** PASTE YOUR VIDEO LINK HERE
 
